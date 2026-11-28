@@ -9,3 +9,5 @@ No account, no app install, no payment.
 ## A note on what you save
 Only save videos you own, or public content you are allowed to download. Respect creators' rights and each platform's terms.
 More tools: https://sstikdown.com
+
+Live tool page: https://sstikdown.github.io/tiktok-video-downloader/
